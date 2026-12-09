@@ -2,7 +2,7 @@
 
 [![npm version](https://img.shields.io/npm/v/vapi-network?label=npm)](https://www.npmjs.com/package/vapi-network)
 [![CI](https://github.com/vAPI-Network/vapi-network/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/vAPI-Network/vapi-network/actions/workflows/ci.yml)
-[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](./LICENSE)
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](../../LICENSE)
 [![Node.js 22 or newer](https://img.shields.io/badge/node-%3E%3D22-brightgreen)](https://nodejs.org)
 
 **One wallet, every x402 API.** `vapi-network` is the open-source, non-custodial
@@ -247,4 +247,4 @@ pnpm pack:check
 
 ## License
 
-Apache-2.0. See [LICENSE](./LICENSE).
+Apache-2.0. See [LICENSE](../../LICENSE).
